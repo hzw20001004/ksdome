@@ -47,6 +47,7 @@ nginx -V
 
 # 1. 校验配置（必做！错了会保留旧配置不生效）
 /home/nginx/nginx-1.31.9/objs/nginx -t
+/home/nginx/nginx-1.31.9/objs/nginx -s reload
 
 # 2. 平滑刷新配置（生产首选，长连接不切断）
 systemctl reload nginx130
